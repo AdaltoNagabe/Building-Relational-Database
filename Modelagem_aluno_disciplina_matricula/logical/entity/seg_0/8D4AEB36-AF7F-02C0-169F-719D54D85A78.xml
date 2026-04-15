@@ -1,0 +1,94 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="8D4AEB36-AF7F-02C0-169F-719D54D85A78" name="Disciplina">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-15 01:33:04 UTC</createdTime>
+<generatorID>90304288-A7BD-4480-41DE-755CC5A9E253</generatorID>
+<ownerDesignName>Modelagem_aluno_disciplina_matricula</ownerDesignName>
+<engineerTo>
+<item key="D01B8158-3A74-29B0-B4C7-9FB798A1EA58" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="cod disciplina" id="B9438F3A-3338-D786-FD64-026F581B7F3C">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-15 01:33:04 UTC</createdTime>
+<generatorID>B2715931-4D74-BD28-0298-524916E9979E</generatorID>
+<ownerDesignName>Modelagem_aluno_disciplina_matricula</ownerDesignName>
+<engineerTo>
+<item key="D01B8158-3A74-29B0-B4C7-9FB798A1EA58" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ch disciplina" id="21EBA230-1ECC-D3E4-9F04-97C6A2235A03">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-15 01:33:04 UTC</createdTime>
+<generatorID>C6D68FBA-CE68-4E0B-A7AD-6DEFC04EE37B</generatorID>
+<ownerDesignName>Modelagem_aluno_disciplina_matricula</ownerDesignName>
+<engineerTo>
+<item key="D01B8158-3A74-29B0-B4C7-9FB798A1EA58" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nome disciplina" id="2A68F1BA-C14C-1119-6425-BDDDABB9D154">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-15 01:33:04 UTC</createdTime>
+<generatorID>3E2EB726-8067-C965-6F9E-5128BC6877C6</generatorID>
+<ownerDesignName>Modelagem_aluno_disciplina_matricula</ownerDesignName>
+<engineerTo>
+<item key="D01B8158-3A74-29B0-B4C7-9FB798A1EA58" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="sem disciplina" id="73CA6983-1CCE-F9AD-96FB-9296A1C136A3">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-15 01:33:04 UTC</createdTime>
+<generatorID>07021F25-04E6-4004-79C0-D583113B3462</generatorID>
+<ownerDesignName>Modelagem_aluno_disciplina_matricula</ownerDesignName>
+<engineerTo>
+<item key="D01B8158-3A74-29B0-B4C7-9FB798A1EA58" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="A5AD17C5-62D9-8E96-0187-499DCF3AE5B1" name="Disciplina PK">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-15 01:33:04 UTC</createdTime>
+<generatorID>7F31A0CD-A1DE-DFCA-E564-4BF79F5DA81F</generatorID>
+<ownerDesignName>Modelagem_aluno_disciplina_matricula</ownerDesignName>
+<engineerTo>
+<item key="D01B8158-3A74-29B0-B4C7-9FB798A1EA58" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>B9438F3A-3338-D786-FD64-026F581B7F3C</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,30 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Diagram class="oracle.dbtools.crest.swingui.relational.DPVRelational" name="Relational_1" id="D87DF029-4DD6-92EC-D7A0-A3FCEF0A3066">
+<createdBy>labsfiap</createdBy>
+<modifiedBy>labsfiap</modifiedBy>
+<createdTime>2026-04-15 01:10:35 UTC</createdTime>
+<autoRoute>false</autoRoute>
+<boxInbox>true</boxInbox>
+<showLegend>false</showLegend>
+<showLabels>false</showLabels>
+<showRelAttributes>false</showRelAttributes>
+<gridEnabled>false</gridEnabled>
+<showGrid>false</showGrid>
+<diagramColor>-1</diagramColor>
+<display>false</display>
+<notation>1</notation>
+<objectViews>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="60B52D60-7DDB-5B9D-1103-276DF15E57B7" otype="Table" vid="2A68BB93-D3A7-9DB1-1A86-AC0EF8A31BD4">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="273" y="231" width="226" height="102"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="6E77F7B0-410C-4153-1455-B638F644774F" otype="Table" vid="F22E4A5F-7A60-9B2B-76CE-8CC82D1D8437">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="46" y="38" width="250" height="102"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="90304288-A7BD-4480-41DE-755CC5A9E253" otype="Table" vid="CE3AA9D6-752F-872D-4394-C0073D11DF96">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="511" y="32" width="268" height="102"/>
+</OView>
+</objectViews>
+</Diagram>

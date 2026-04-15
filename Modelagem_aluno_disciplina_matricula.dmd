@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="Modelagem_aluno_disciplina_matricula" id="E83AE2E9-B9A6-0397-8374-10C83C4CDE3A" version="3.5">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-15 00:17:46 UTC</createdTime>
+<ownerDesignName>Modelagem_aluno_disciplina_matricula</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>E83AE2E9-B9A6-0397-8374-10C83C4CDE3A</designId>
+</OSDM_Design>

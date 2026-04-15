@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="36B01A40-2234-570E-9E5B-52AD5E9C40F9" mainViewID="81916EA8-E80A-E457-1A34-B20E2951969B">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-15 00:17:46 UTC</createdTime>
+<ownerDesignName>Modelagem_aluno_disciplina_matricula</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>

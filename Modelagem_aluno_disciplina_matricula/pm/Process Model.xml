@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<ProcessModel class="oracle.dbtools.crest.model.design.process.ProcessModel" name="Process Model" id="1736ACC0-AD43-3FA3-C8DF-420A9F4509D5">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-15 00:17:46 UTC</createdTime>
+<ownerDesignName>Modelagem_aluno_disciplina_matricula</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</ProcessModel>

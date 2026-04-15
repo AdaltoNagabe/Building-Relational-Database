@@ -1,0 +1,6 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<oracle.dbtools.crest.model.design.relational.RelationalDesign>
+   <object objectType="Table" objectID="6E77F7B0-410C-4153-1455-B638F644774F" name="Aluno" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.relational.Table" propertyParentId="D01B8158-3A74-29B0-B4C7-9FB798A1EA58" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Table" objectID="90304288-A7BD-4480-41DE-755CC5A9E253" name="Disciplina" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.relational.Table" propertyParentId="D01B8158-3A74-29B0-B4C7-9FB798A1EA58" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Table" objectID="60B52D60-7DDB-5B9D-1103-276DF15E57B7" name="Matricula" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.relational.Table" propertyParentId="D01B8158-3A74-29B0-B4C7-9FB798A1EA58" propertySourceId="" propertyTargetId=""/>
+</oracle.dbtools.crest.model.design.relational.RelationalDesign>

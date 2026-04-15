@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_3" directorySegmentName="seg_0" id="FB7C40EE-335D-A3FA-1C57-C59727055A39">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-15 01:34:56 UTC</createdTime>
+<ownerDesignName>Modelagem_aluno_disciplina_matricula</ownerDesignName>
+<engineerTo>
+<item key="D01B8158-3A74-29B0-B4C7-9FB798A1EA58" value="true"/>
+</engineerTo>
+<sourcePk>42A0CF9E-B4D1-B5A5-B8B2-9F9E506E3AC5</sourcePk>
+<targetPk>A5AD17C5-62D9-8E96-0187-499DCF3AE5B1</targetPk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>*</sourceCardinality>
+<sourceEntity>90BBF21B-363D-E28D-ACCB-128364B0FEFB</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>8D4AEB36-AF7F-02C0-169F-719D54D85A78</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

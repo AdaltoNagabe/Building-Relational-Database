@@ -1,0 +1,94 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="93767126-9DD9-BD06-0332-6DDFF1ED60A1" name="Aluno">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-15 01:33:04 UTC</createdTime>
+<generatorID>6E77F7B0-410C-4153-1455-B638F644774F</generatorID>
+<ownerDesignName>Modelagem_aluno_disciplina_matricula</ownerDesignName>
+<engineerTo>
+<item key="D01B8158-3A74-29B0-B4C7-9FB798A1EA58" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="cod aluno" id="B24A48CD-4585-4227-4F04-1CF2B3BA251F">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-15 01:33:04 UTC</createdTime>
+<generatorID>E215BD9E-DC98-CF6A-62F2-E41FF4345F86</generatorID>
+<ownerDesignName>Modelagem_aluno_disciplina_matricula</ownerDesignName>
+<engineerTo>
+<item key="D01B8158-3A74-29B0-B4C7-9FB798A1EA58" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nome aluno" id="21E67192-E592-85D7-A398-74E717773B96">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-15 01:33:04 UTC</createdTime>
+<generatorID>F6DBF375-7D43-7792-EB0E-13E6B0F97FF7</generatorID>
+<ownerDesignName>Modelagem_aluno_disciplina_matricula</ownerDesignName>
+<engineerTo>
+<item key="D01B8158-3A74-29B0-B4C7-9FB798A1EA58" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="matricula aluno" id="73152C74-F3B5-F300-A4AE-5C4A756011F4">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-15 01:33:04 UTC</createdTime>
+<generatorID>16723A72-C897-15CD-6EAC-65080DC58C41</generatorID>
+<ownerDesignName>Modelagem_aluno_disciplina_matricula</ownerDesignName>
+<engineerTo>
+<item key="D01B8158-3A74-29B0-B4C7-9FB798A1EA58" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="curso aluno" id="B4ECCC20-C72C-DE93-39B6-20063F184516">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-15 01:33:04 UTC</createdTime>
+<generatorID>5C4C6299-BDCE-18A8-980B-D2E4FDE4AE65</generatorID>
+<ownerDesignName>Modelagem_aluno_disciplina_matricula</ownerDesignName>
+<engineerTo>
+<item key="D01B8158-3A74-29B0-B4C7-9FB798A1EA58" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 BYTE</dataTypeSize>
+<ownDataTypeParameters>100 BYTE,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="E130837F-F51A-92E1-2651-0C5F1AC2330A" name="Aluno PK">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-15 01:33:04 UTC</createdTime>
+<generatorID>1C5FC1DA-9AAB-0E1D-0B33-77296FE68B0B</generatorID>
+<ownerDesignName>Modelagem_aluno_disciplina_matricula</ownerDesignName>
+<engineerTo>
+<item key="D01B8158-3A74-29B0-B4C7-9FB798A1EA58" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>B24A48CD-4585-4227-4F04-1CF2B3BA251F</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

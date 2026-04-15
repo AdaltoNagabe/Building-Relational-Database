@@ -1,0 +1,123 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="90BBF21B-363D-E28D-ACCB-128364B0FEFB" name="Matricula">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-15 01:33:04 UTC</createdTime>
+<generatorID>60B52D60-7DDB-5B9D-1103-276DF15E57B7</generatorID>
+<ownerDesignName>Modelagem_aluno_disciplina_matricula</ownerDesignName>
+<engineerTo>
+<item key="D01B8158-3A74-29B0-B4C7-9FB798A1EA58" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="cod matricula" id="D95D7A28-F605-E0CD-2096-5CD95190D7D2">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-15 01:33:04 UTC</createdTime>
+<generatorID>CE6CD5FE-A60B-2341-C064-B44DB2025C82</generatorID>
+<ownerDesignName>Modelagem_aluno_disciplina_matricula</ownerDesignName>
+<engineerTo>
+<item key="D01B8158-3A74-29B0-B4C7-9FB798A1EA58" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="data matricula" id="4721E7C6-3638-8CC4-0D0D-8A59E3D56B66">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-15 01:33:04 UTC</createdTime>
+<generatorID>D1F04D4E-DA8C-91E9-4838-EE819DA88A5D</generatorID>
+<ownerDesignName>Modelagem_aluno_disciplina_matricula</ownerDesignName>
+<engineerTo>
+<item key="D01B8158-3A74-29B0-B4C7-9FB798A1EA58" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="situacao matricula" id="19CB306D-BB6B-5DEB-DFAC-107ADA0D73AE">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-15 01:33:04 UTC</createdTime>
+<generatorID>CA9F00BD-A903-91A7-1F5E-2308C1AF53D5</generatorID>
+<ownerDesignName>Modelagem_aluno_disciplina_matricula</ownerDesignName>
+<engineerTo>
+<item key="D01B8158-3A74-29B0-B4C7-9FB798A1EA58" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="semestre matricula" id="880A6B1D-C4B2-8C89-F005-34DC85CC4457">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-15 01:33:04 UTC</createdTime>
+<generatorID>D41842D4-612D-8B56-988E-F8DFEDA4D858</generatorID>
+<ownerDesignName>Modelagem_aluno_disciplina_matricula</ownerDesignName>
+<engineerTo>
+<item key="D01B8158-3A74-29B0-B4C7-9FB798A1EA58" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cod aluno" id="63455CE0-D167-6B0C-FA39-A78D445594A1">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-15 01:34:08 UTC</createdTime>
+<generatorID>A4D30010-A0C4-F3B1-384D-522EA0443381</generatorID>
+<ownerDesignName>Modelagem_aluno_disciplina_matricula</ownerDesignName>
+<engineerTo>
+<item key="D01B8158-3A74-29B0-B4C7-9FB798A1EA58" value="true"/>
+</engineerTo>
+<referedAttribute>B24A48CD-4585-4227-4F04-1CF2B3BA251F</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cod disciplina" id="DF5C7D83-62C7-F6D7-8815-CBA5F5FA1072">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-15 01:35:22 UTC</createdTime>
+<generatorID>FB7C40EE-335D-A3FA-1C57-C59727055A39</generatorID>
+<ownerDesignName>Modelagem_aluno_disciplina_matricula</ownerDesignName>
+<engineerTo>
+<item key="D01B8158-3A74-29B0-B4C7-9FB798A1EA58" value="true"/>
+</engineerTo>
+<referedAttribute>B9438F3A-3338-D786-FD64-026F581B7F3C</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="42A0CF9E-B4D1-B5A5-B8B2-9F9E506E3AC5" name="Matricula PK">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-15 01:33:04 UTC</createdTime>
+<generatorID>35068AE9-4B00-CE86-554F-3AD4F7FB4E8C</generatorID>
+<ownerDesignName>Modelagem_aluno_disciplina_matricula</ownerDesignName>
+<engineerTo>
+<item key="D01B8158-3A74-29B0-B4C7-9FB798A1EA58" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>D95D7A28-F605-E0CD-2096-5CD95190D7D2</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
