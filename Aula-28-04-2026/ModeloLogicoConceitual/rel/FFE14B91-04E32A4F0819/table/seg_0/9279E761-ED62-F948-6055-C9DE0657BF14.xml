@@ -1,0 +1,73 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="9279E761-ED62-F948-6055-C9DE0657BF14" name="Usuario">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-29 01:12:25 UTC</createdTime>
+<generatorID>D76B09BC-085B-1F29-B214-22E5AC2A143F</generatorID>
+<ownerDesignName>ModeloLogicoConceitual</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cod_usuario" id="4C3F30E5-54A4-5C13-51D5-1E7EC68AB6FF">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-29 01:12:25 UTC</createdTime>
+<generatorID>CAAD9791-F331-8A18-103A-2E31C00632BB</generatorID>
+<ownerDesignName>ModeloLogicoConceitual</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nome_usuario" id="36E7DE8B-F77D-E436-7C94-ED4718EF8B55">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-29 01:12:25 UTC</createdTime>
+<generatorID>CFC0357D-A5BA-D779-748D-BC6533D0284C</generatorID>
+<ownerDesignName>ModeloLogicoConceitual</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="mail_usuario" id="5ED6477E-86CC-B27E-4479-8FF172B8D6F6">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-29 01:12:25 UTC</createdTime>
+<generatorID>DB216D5B-4338-CF4D-429D-928BE6B56698</generatorID>
+<ownerDesignName>ModeloLogicoConceitual</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="dtcadastro_usuario" id="C17054E8-1A29-CD3B-DAD0-BF4EF08BFEAE">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-29 01:12:25 UTC</createdTime>
+<generatorID>1DD3F51D-096B-8BB7-CBEB-9D4FF2AEC7FB</generatorID>
+<ownerDesignName>ModeloLogicoConceitual</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="F8130E78-E987-7D4B-B8CF-0FF8775595D7" name="Usuario_PK">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-29 01:12:25 UTC</createdTime>
+<generatorID>C16B0829-EDB0-B7B5-20A3-CCFCC4E24737</generatorID>
+<ownerDesignName>ModeloLogicoConceitual</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4C3F30E5-54A4-5C13-51D5-1E7EC68AB6FF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

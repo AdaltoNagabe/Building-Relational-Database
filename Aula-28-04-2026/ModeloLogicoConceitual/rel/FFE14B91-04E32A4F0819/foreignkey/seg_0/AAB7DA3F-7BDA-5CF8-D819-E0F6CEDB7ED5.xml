@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="AAB7DA3F-7BDA-5CF8-D819-E0F6CEDB7ED5" containerWithKeyObject="A830FC4F-92C8-5804-D442-100672FBAD93" localFKIndex="303CB4A3-2C44-92FD-4B7E-A40FBF93A399" name="Tarefa_Usuario_FK">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-29 01:12:25 UTC</createdTime>
+<generatorID>E56C4040-B2A3-D19B-AD51-60E1E26D92FD</generatorID>
+<ownerDesignName>ModeloLogicoConceitual</ownerDesignName>
+<referredTableLongName>Usuario</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>9279E761-ED62-F948-6055-C9DE0657BF14</referredTableID>
+<keyObject>F8130E78-E987-7D4B-B8CF-0FF8775595D7</keyObject>
+<referredKeyID>F8130E78-E987-7D4B-B8CF-0FF8775595D7</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>cod_usuario</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

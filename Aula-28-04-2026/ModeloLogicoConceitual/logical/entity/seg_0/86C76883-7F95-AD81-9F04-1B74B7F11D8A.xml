@@ -1,0 +1,116 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="86C76883-7F95-AD81-9F04-1B74B7F11D8A" name="Tarefa">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-29 01:02:46 UTC</createdTime>
+<ownerDesignName>ModeloLogicoConceitual</ownerDesignName>
+<engineerTo>
+<item key="FFE14B91-E324-97EE-EF61-04E32A4F0819" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="cod_tarefa" id="55D66DDD-B966-0C4D-FDA4-F17551BE5205">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-29 01:03:13 UTC</createdTime>
+<ownerDesignName>ModeloLogicoConceitual</ownerDesignName>
+<engineerTo>
+<item key="FFE14B91-E324-97EE-EF61-04E32A4F0819" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nome_tarefa" id="2E37FA81-9001-6628-4977-B077C0BDD2C9">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-29 01:03:24 UTC</createdTime>
+<ownerDesignName>ModeloLogicoConceitual</ownerDesignName>
+<engineerTo>
+<item key="FFE14B91-E324-97EE-EF61-04E32A4F0819" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="descricao_tarefa" id="34B53DB9-6A72-04FE-0DFB-85BB6FFFCD14">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-29 01:03:28 UTC</createdTime>
+<ownerDesignName>ModeloLogicoConceitual</ownerDesignName>
+<engineerTo>
+<item key="FFE14B91-E324-97EE-EF61-04E32A4F0819" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="status_tarefa" id="2D804279-E018-0E21-2B94-708311E320FF">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-29 01:03:34 UTC</createdTime>
+<commentInRDBMS><![CDATA[O status da tarefa deve indicar se ela está ou não concluída]]></commentInRDBMS>
+<ownerDesignName>ModeloLogicoConceitual</ownerDesignName>
+<engineerTo>
+<item key="FFE14B91-E324-97EE-EF61-04E32A4F0819" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="dtcriacao_tarefa" id="D654E9CE-336B-8A38-FD20-C54EF28923E4">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-29 01:03:45 UTC</createdTime>
+<ownerDesignName>ModeloLogicoConceitual</ownerDesignName>
+<engineerTo>
+<item key="FFE14B91-E324-97EE-EF61-04E32A4F0819" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cod_usuario" id="CFD79A97-D17C-1E1C-DE78-9172C2C3366D">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-29 01:05:01 UTC</createdTime>
+<generatorID>E56C4040-B2A3-D19B-AD51-60E1E26D92FD</generatorID>
+<ownerDesignName>ModeloLogicoConceitual</ownerDesignName>
+<engineerTo>
+<item key="FFE14B91-E324-97EE-EF61-04E32A4F0819" value="true"/>
+</engineerTo>
+<referedAttribute>CAAD9791-F331-8A18-103A-2E31C00632BB</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="8E155542-EB03-4E55-5A10-3D3E239A145F" name="Tarefa PK">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-29 01:03:22 UTC</createdTime>
+<ownerDesignName>ModeloLogicoConceitual</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="FFE14B91-E324-97EE-EF61-04E32A4F0819" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>55D66DDD-B966-0C4D-FDA4-F17551BE5205</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
