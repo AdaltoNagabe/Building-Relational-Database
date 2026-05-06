@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="Funcionario_Endereco_Telefone" id="948601F4-CB21-35BF-0FF3-31EB42399730" version="3.5">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-06 00:35:54 UTC</createdTime>
+<ownerDesignName>Funcionario_Endereco_Telefone</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>948601F4-CB21-35BF-0FF3-31EB42399730</designId>
+</OSDM_Design>

@@ -1,0 +1,89 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="3CC9B241-6998-B3B7-5330-4C0ADE69DB24" name="Telefone_Funcionario">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-06 01:20:38 UTC</createdTime>
+<generatorID>A4BCF9A5-02BD-5EA0-E7A5-77F01EF46A74</generatorID>
+<ownerDesignName>Funcionario_Endereco_Telefone</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cod_telefone" id="CFA8ABED-42EE-889B-F15D-B0E846D85C4D">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-06 01:20:38 UTC</createdTime>
+<generatorID>6284C782-742A-52F1-3DCD-97EF8A3A9A0C</generatorID>
+<ownerDesignName>Funcionario_Endereco_Telefone</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="telefone_func" id="16908BE1-63FD-3A4C-D2F2-3A7BDD4FE3D5">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-06 01:20:38 UTC</createdTime>
+<generatorID>E03D5931-A731-2DC1-B94C-84B6576C6C60</generatorID>
+<ownerDesignName>Funcionario_Endereco_Telefone</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tipo_telefone" id="50EF2BFA-E521-B2FF-3933-32EBF9BFF854">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-06 01:20:38 UTC</createdTime>
+<generatorID>74448948-DCCD-9680-CD75-D6D5A30D6410</generatorID>
+<ownerDesignName>Funcionario_Endereco_Telefone</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="matricula_func" id="041D6AFD-3C6E-4308-2E3F-5CE7385298E7">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-06 01:20:38 UTC</createdTime>
+<generatorID>7E3B9F68-76F7-099D-D322-2BA9D8620643</generatorID>
+<ownerDesignName>Funcionario_Endereco_Telefone</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="68414479-F145-C6B0-357C-11AD13C7DADE" referredColumn="6CBC3139-65BF-7D0B-173D-61FFD6D95242"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="1DF9005C-1AA6-5696-F874-54CF8A67B848" name="Telefone_Funcionario_PK">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-06 01:20:38 UTC</createdTime>
+<generatorID>16E0826B-616F-A510-A5FE-85CF362B3AEC</generatorID>
+<ownerDesignName>Funcionario_Endereco_Telefone</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CFA8ABED-42EE-889B-F15D-B0E846D85C4D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="252A75C8-7B2C-B90A-66E0-F91C7B203B40" name="Telefone_Funcionario_Funcionario_FK">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-06 01:20:38 UTC</createdTime>
+<generatorID>85CCA054-AFCC-E012-1966-8F405DC15CCA</generatorID>
+<ownerDesignName>Funcionario_Endereco_Telefone</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="041D6AFD-3C6E-4308-2E3F-5CE7385298E7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

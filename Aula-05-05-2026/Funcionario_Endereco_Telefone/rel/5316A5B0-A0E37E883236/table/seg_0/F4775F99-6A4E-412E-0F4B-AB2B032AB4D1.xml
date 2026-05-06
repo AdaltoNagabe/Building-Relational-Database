@@ -1,0 +1,102 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="F4775F99-6A4E-412E-0F4B-AB2B032AB4D1" name="endereco">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-06 01:20:38 UTC</createdTime>
+<generatorID>8BD07278-BB3E-5F76-BE80-0FE49DFD0DFD</generatorID>
+<ownerDesignName>Funcionario_Endereco_Telefone</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cod_endereco" id="85D804C5-ECEF-A104-9F15-4B579B7F8A4F">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-06 01:20:38 UTC</createdTime>
+<generatorID>64B2E329-E24A-1F36-3227-BAE25CDB186F</generatorID>
+<ownerDesignName>Funcionario_Endereco_Telefone</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="logradouro" id="2D355AAB-B7D2-8B1B-CD6A-E770D9E0E7B9">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-06 01:20:38 UTC</createdTime>
+<generatorID>B395F3E9-CE52-118D-A4A8-04A3195345A2</generatorID>
+<ownerDesignName>Funcionario_Endereco_Telefone</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="bairro" id="4925AFB6-A52F-70D6-24A6-4048B1D0F833">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-06 01:20:38 UTC</createdTime>
+<generatorID>08C577BA-D1E6-743B-9AC9-ABA70FFBF457</generatorID>
+<ownerDesignName>Funcionario_Endereco_Telefone</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cep" id="B3D845AB-F892-251A-6718-39AF1F5BBA5D">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-06 01:20:38 UTC</createdTime>
+<generatorID>E9EAE7AD-B193-BCEA-4290-97FBE1993DFF</generatorID>
+<ownerDesignName>Funcionario_Endereco_Telefone</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>8</dataTypePrecision>
+<ownDataTypeParameters>,8,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="matricula_func" id="305DBC0D-04B3-0C62-A113-D24163398451">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-06 01:20:38 UTC</createdTime>
+<generatorID>41DB0024-C156-8B03-FCC7-7E99C522F071</generatorID>
+<ownerDesignName>Funcionario_Endereco_Telefone</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="806FD4CD-8273-B107-FDB5-A67E58A64E72" referredColumn="6CBC3139-65BF-7D0B-173D-61FFD6D95242"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="E79FE476-32D9-57F3-22DC-FD4A486F9223" name="endereco_funcionario_PK">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-06 01:20:38 UTC</createdTime>
+<generatorID>A0B9278C-9D45-5273-1A5F-95340D4A817F</generatorID>
+<ownerDesignName>Funcionario_Endereco_Telefone</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="85D804C5-ECEF-A104-9F15-4B579B7F8A4F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="2E2E71B7-5740-F4DB-2DE0-EDD659DA8031" name="endereco_funcionario_Funcionario_FK">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-06 01:20:38 UTC</createdTime>
+<generatorID>67307CA1-298E-2289-FB10-205B00EFBAD2</generatorID>
+<ownerDesignName>Funcionario_Endereco_Telefone</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="305DBC0D-04B3-0C62-A113-D24163398451"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="6A6C2ADE-C004-AB9F-77BF-C8439E65330A" mainViewID="52F14B48-E0A7-3432-60FF-C8728B0A9807">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-06 00:35:54 UTC</createdTime>
+<ownerDesignName>Funcionario_Endereco_Telefone</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>

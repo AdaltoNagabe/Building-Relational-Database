@@ -1,0 +1,50 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Diagram class="oracle.dbtools.crest.swingui.logical.DPVLogical" name="Logical" id="52F14B48-E0A7-3432-60FF-C8728B0A9807">
+<createdBy>labsfiap</createdBy>
+<modifiedBy>labsfiap</modifiedBy>
+<createdTime>2026-05-06 00:36:19 UTC</createdTime>
+<autoRoute>false</autoRoute>
+<boxInbox>true</boxInbox>
+<showLegend>false</showLegend>
+<showLabels>false</showLabels>
+<showRelAttributes>false</showRelAttributes>
+<gridEnabled>false</gridEnabled>
+<showGrid>false</showGrid>
+<diagramColor>-1</diagramColor>
+<display>false</display>
+<notation>1</notation>
+<objectViews>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="8BD07278-BB3E-5F76-BE80-0FE49DFD0DFD" otype="Entity" vid="FB04FD74-D2F8-5B90-ABB1-D3676ADE3ACB">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="550" y="64" width="162" height="96"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="8FA5071A-02AD-EAB8-8B42-3D93569315E7" otype="Entity" vid="1FD6BE5D-6317-342A-B7A9-48A3DC5C8103">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="300" y="64" width="165" height="82"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="A4BCF9A5-02BD-5EA0-E7A5-77F01EF46A74" otype="Entity" vid="D5C42AA6-3EC3-8D58-F3B2-86DA9B9D2F0A">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="67" y="64" width="162" height="82"/>
+</OView>
+</objectViews>
+<connectors>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="67307CA1-298E-2289-FB10-205B00EFBAD2" otype="Relation" vid_source="1FD6BE5D-6317-342A-B7A9-48A3DC5C8103" vid_target="FB04FD74-D2F8-5B90-ABB1-D3676ADE3ACB">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="465" y="90"/>
+<point x="550" y="90"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="85CCA054-AFCC-E012-1966-8F405DC15CCA" otype="Relation" vid_source="1FD6BE5D-6317-342A-B7A9-48A3DC5C8103" vid_target="D5C42AA6-3EC3-8D58-F3B2-86DA9B9D2F0A">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="300" y="120"/>
+<point x="229" y="120"/>
+</points>
+</Connector>
+</connectors>
+</Diagram>

@@ -1,0 +1,76 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="BAFB2E05-93BE-4F6A-01FB-2DF7AEBE522E" name="Funcionario">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-06 01:20:38 UTC</createdTime>
+<generatorID>8FA5071A-02AD-EAB8-8B42-3D93569315E7</generatorID>
+<ownerDesignName>Funcionario_Endereco_Telefone</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="matricula_func" id="6CBC3139-65BF-7D0B-173D-61FFD6D95242">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-06 01:20:38 UTC</createdTime>
+<generatorID>10FD53FF-D700-4BE2-2AC4-460A1B88960A</generatorID>
+<ownerDesignName>Funcionario_Endereco_Telefone</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nome_funcionario" id="5082ACBB-CB92-54C0-D288-85DCEA1DCC05">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-06 01:20:38 UTC</createdTime>
+<generatorID>C9D4E761-BFA6-0CE1-240A-6D2C5830945D</generatorID>
+<ownerDesignName>Funcionario_Endereco_Telefone</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="sexo_funcionario" id="1E1369A7-C840-1ADE-EA3E-5DE42F0D0147">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-06 01:20:38 UTC</createdTime>
+<generatorID>F72C1C75-2549-FAC5-E95A-6CDEEFCC81EB</generatorID>
+<ownerDesignName>Funcionario_Endereco_Telefone</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="salario_funcionario" id="87794768-4415-9EE0-4148-A0B9475C2009">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-06 01:20:38 UTC</createdTime>
+<generatorID>8E6E8D6A-FE45-C887-5F2D-7D71E397318C</generatorID>
+<ownerDesignName>Funcionario_Endereco_Telefone</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="91E2DB54-EE0E-F31B-7E6E-FEA00F3739DE" name="Funcionario_PK">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-06 01:20:38 UTC</createdTime>
+<generatorID>B0166287-5138-265D-DAAD-793001A6532E</generatorID>
+<ownerDesignName>Funcionario_Endereco_Telefone</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6CBC3139-65BF-7D0B-173D-61FFD6D95242"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,50 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Diagram class="oracle.dbtools.crest.swingui.relational.DPVRelational" name="Relational_1" id="6683A412-1E70-7024-F399-5B3A3B186A1B">
+<createdBy>labsfiap</createdBy>
+<modifiedBy>labsfiap</modifiedBy>
+<createdTime>2026-05-06 00:51:36 UTC</createdTime>
+<autoRoute>false</autoRoute>
+<boxInbox>true</boxInbox>
+<showLegend>false</showLegend>
+<showLabels>false</showLabels>
+<showRelAttributes>false</showRelAttributes>
+<gridEnabled>false</gridEnabled>
+<showGrid>false</showGrid>
+<diagramColor>-1</diagramColor>
+<display>false</display>
+<notation>1</notation>
+<objectViews>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="3CC9B241-6998-B3B7-5330-4C0ADE69DB24" otype="Table" vid="41CEE785-725E-3E43-184E-A0F51CD737E1">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="45" y="7" width="304" height="122"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="BAFB2E05-93BE-4F6A-01FB-2DF7AEBE522E" otype="Table" vid="E2183660-9444-C6D2-6629-F88B0DE94B0F">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="116" y="194" width="263" height="102"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="F4775F99-6A4E-412E-0F4B-AB2B032AB4D1" otype="Table" vid="3999FF48-6BCB-CB35-A623-4D63B6B30E18">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="126" y="335" width="303" height="136"/>
+</OView>
+</objectViews>
+<connectors>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="68414479-F145-C6B0-357C-11AD13C7DADE" otype="FKIndexAssociation" vid_source="E2183660-9444-C6D2-6629-F88B0DE94B0F" vid_target="41CEE785-725E-3E43-184E-A0F51CD737E1">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="198" y="194"/>
+<point x="198" y="129"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="806FD4CD-8273-B107-FDB5-A67E58A64E72" otype="FKIndexAssociation" vid_source="E2183660-9444-C6D2-6629-F88B0DE94B0F" vid_target="3999FF48-6BCB-CB35-A623-4D63B6B30E18">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="207" y="296"/>
+<point x="550" y="160"/>
+</points>
+</Connector>
+</connectors>
+</Diagram>

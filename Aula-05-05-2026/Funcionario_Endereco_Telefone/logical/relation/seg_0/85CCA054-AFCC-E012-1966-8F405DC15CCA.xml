@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_3" directorySegmentName="seg_0" id="85CCA054-AFCC-E012-1966-8F405DC15CCA">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-06 00:53:43 UTC</createdTime>
+<ownerDesignName>Funcionario_Endereco_Telefone</ownerDesignName>
+<engineerTo>
+<item key="5316A5B0-81A7-1B7D-3FFB-A0E37E883236" value="true"/>
+</engineerTo>
+<sourcePk>B0166287-5138-265D-DAAD-793001A6532E</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>8FA5071A-02AD-EAB8-8B42-3D93569315E7</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>A4BCF9A5-02BD-5EA0-E7A5-77F01EF46A74</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

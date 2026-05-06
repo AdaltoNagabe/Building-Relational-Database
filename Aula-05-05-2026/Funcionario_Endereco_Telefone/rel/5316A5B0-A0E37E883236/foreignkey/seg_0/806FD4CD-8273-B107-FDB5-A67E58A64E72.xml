@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="806FD4CD-8273-B107-FDB5-A67E58A64E72" containerWithKeyObject="F4775F99-6A4E-412E-0F4B-AB2B032AB4D1" localFKIndex="2E2E71B7-5740-F4DB-2DE0-EDD659DA8031" name="endereco_funcionario_Funcionario_FK">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-06 01:20:38 UTC</createdTime>
+<generatorID>67307CA1-298E-2289-FB10-205B00EFBAD2</generatorID>
+<ownerDesignName>Funcionario_Endereco_Telefone</ownerDesignName>
+<referredTableLongName>Funcionario</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>BAFB2E05-93BE-4F6A-01FB-2DF7AEBE522E</referredTableID>
+<keyObject>91E2DB54-EE0E-F31B-7E6E-FEA00F3739DE</keyObject>
+<referredKeyID>91E2DB54-EE0E-F31B-7E6E-FEA00F3739DE</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>matricula_func</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

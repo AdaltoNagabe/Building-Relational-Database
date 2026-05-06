@@ -1,0 +1,88 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="A4BCF9A5-02BD-5EA0-E7A5-77F01EF46A74" name="Telefone">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-06 00:43:44 UTC</createdTime>
+<ownerDesignName>Funcionario_Endereco_Telefone</ownerDesignName>
+<engineerTo>
+<item key="5316A5B0-81A7-1B7D-3FFB-A0E37E883236" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="cod_telefone" id="6284C782-742A-52F1-3DCD-97EF8A3A9A0C">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-06 00:44:02 UTC</createdTime>
+<ownerDesignName>Funcionario_Endereco_Telefone</ownerDesignName>
+<engineerTo>
+<item key="5316A5B0-81A7-1B7D-3FFB-A0E37E883236" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="telefone_func" id="E03D5931-A731-2DC1-B94C-84B6576C6C60">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-06 00:45:36 UTC</createdTime>
+<ownerDesignName>Funcionario_Endereco_Telefone</ownerDesignName>
+<engineerTo>
+<item key="5316A5B0-81A7-1B7D-3FFB-A0E37E883236" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tipo_telefone" id="74448948-DCCD-9680-CD75-D6D5A30D6410">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-06 00:46:16 UTC</createdTime>
+<ownerDesignName>Funcionario_Endereco_Telefone</ownerDesignName>
+<engineerTo>
+<item key="5316A5B0-81A7-1B7D-3FFB-A0E37E883236" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="matricula_func" id="7E3B9F68-76F7-099D-D322-2BA9D8620643">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-06 00:53:43 UTC</createdTime>
+<generatorID>85CCA054-AFCC-E012-1966-8F405DC15CCA</generatorID>
+<ownerDesignName>Funcionario_Endereco_Telefone</ownerDesignName>
+<engineerTo>
+<item key="5316A5B0-81A7-1B7D-3FFB-A0E37E883236" value="true"/>
+</engineerTo>
+<referedAttribute>10FD53FF-D700-4BE2-2AC4-460A1B88960A</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="16E0826B-616F-A510-A5FE-85CF362B3AEC" name="Telefone_Funcionario PK">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-06 00:44:10 UTC</createdTime>
+<ownerDesignName>Funcionario_Endereco_Telefone</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="5316A5B0-81A7-1B7D-3FFB-A0E37E883236" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>6284C782-742A-52F1-3DCD-97EF8A3A9A0C</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
