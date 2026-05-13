@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="Funcionario-departamento" id="BE258D82-8A5F-C4A9-8F8F-B95200A214D3" version="3.5">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-13 00:29:14 UTC</createdTime>
+<ownerDesignName>Funcionario-departamento</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>BE258D82-8A5F-C4A9-8F8F-B95200A214D3</designId>
+</OSDM_Design>

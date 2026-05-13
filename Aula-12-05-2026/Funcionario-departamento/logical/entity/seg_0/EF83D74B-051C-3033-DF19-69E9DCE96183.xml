@@ -1,0 +1,104 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="EF83D74B-051C-3033-DF19-69E9DCE96183" name="Funcionario">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-13 00:31:23 UTC</createdTime>
+<ownerDesignName>Funcionario-departamento</ownerDesignName>
+<engineerTo>
+<item key="ABBCBFFF-F3A6-53B7-CB74-A81200903AC0" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="matricula" id="76E909F9-0880-2E41-3283-D971257D4EC4">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-13 00:31:46 UTC</createdTime>
+<ownerDesignName>Funcionario-departamento</ownerDesignName>
+<engineerTo>
+<item key="ABBCBFFF-F3A6-53B7-CB74-A81200903AC0" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nome" id="4FFA4613-7BE5-F33A-ACA0-8EE7F2C83C28">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-13 00:32:21 UTC</createdTime>
+<ownerDesignName>Funcionario-departamento</ownerDesignName>
+<engineerTo>
+<item key="ABBCBFFF-F3A6-53B7-CB74-A81200903AC0" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="sexo" id="E825A61A-5B44-B6D6-EA77-1BA0EC33C8BF">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-13 00:33:28 UTC</createdTime>
+<ownerDesignName>Funcionario-departamento</ownerDesignName>
+<engineerTo>
+<item key="ABBCBFFF-F3A6-53B7-CB74-A81200903AC0" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1 CHAR</dataTypeSize>
+<ownDataTypeParameters>1 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="salario" id="0DF67554-6D8B-5B95-EEE0-FD0EBEF58CC5">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-13 00:34:18 UTC</createdTime>
+<ownerDesignName>Funcionario-departamento</ownerDesignName>
+<engineerTo>
+<item key="ABBCBFFF-F3A6-53B7-CB74-A81200903AC0" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,7,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_departamento" id="20473A27-C309-274F-20B2-2E874D94FD60">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-13 00:38:52 UTC</createdTime>
+<generatorID>A171D797-3B7B-E42D-28EC-1EA5322F8A8A</generatorID>
+<ownerDesignName>Funcionario-departamento</ownerDesignName>
+<engineerTo>
+<item key="ABBCBFFF-F3A6-53B7-CB74-A81200903AC0" value="true"/>
+</engineerTo>
+<referedAttribute>F747CE6F-51E7-62F5-99AA-8915B0E11609</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="A01AE3A2-75B0-9F62-56F3-6D569D46515A" name="Funcionario PK">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-05-13 00:32:15 UTC</createdTime>
+<ownerDesignName>Funcionario-departamento</ownerDesignName>
+<engineerTo>
+<item key="ABBCBFFF-F3A6-53B7-CB74-A81200903AC0" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>76E909F9-0880-2E41-3283-D971257D4EC4</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
