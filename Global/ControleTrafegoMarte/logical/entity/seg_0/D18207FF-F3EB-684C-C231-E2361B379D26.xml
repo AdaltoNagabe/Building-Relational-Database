@@ -1,0 +1,131 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="D18207FF-F3EB-684C-C231-E2361B379D26" name="veiculo_especificacao">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 13:24:51 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<engineerTo>
+<item key="DC611B95-6FA2-F6AC-BE07-01970604C63B" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_especificacao" id="50B69408-38FE-65B1-699E-B73A6B9673D2">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 13:25:12 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<engineerTo>
+<item key="DC611B95-6FA2-F6AC-BE07-01970604C63B" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="modelo" id="12707D3B-D474-BB70-222D-D4B1733AA27C">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 13:25:33 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<engineerTo>
+<item key="DC611B95-6FA2-F6AC-BE07-01970604C63B" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fabricante" id="D2564D85-616C-0F88-B03E-A7E8BD17ECFB">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 13:25:51 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<engineerTo>
+<item key="DC611B95-6FA2-F6AC-BE07-01970604C63B" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="propulsao" id="7BBE3ED5-004B-2F46-997C-1445C4DCA76F">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 13:26:27 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<engineerTo>
+<item key="DC611B95-6FA2-F6AC-BE07-01970604C63B" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="peso" id="35D3E5E6-9978-3E9E-0FE9-6E5A6E5663F2">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 13:26:47 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<engineerTo>
+<item key="DC611B95-6FA2-F6AC-BE07-01970604C63B" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<dataTypeScale>1</dataTypeScale>
+<ownDataTypeParameters>,7,1</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fabricacao" id="9BE516BA-C3D8-1764-2E69-2B370A3751E6">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 13:28:24 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<engineerTo>
+<item key="DC611B95-6FA2-F6AC-BE07-01970604C63B" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_veiculo" id="6F60AB61-9FDF-2375-9DB8-53CF903063FB">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:14:51 UTC</createdTime>
+<generatorID>0E7604C3-B3BC-4D43-35B0-5ECF7B59E837</generatorID>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<engineerTo>
+<item key="DC611B95-6FA2-F6AC-BE07-01970604C63B" value="true"/>
+</engineerTo>
+<referedAttribute>82686C52-352A-1F66-B46B-288C0E6194C7</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="04FB1B60-233F-EA03-0190-C2E5C0358BBF" name="veiculo_especificacao PK">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 13:29:23 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<engineerTo>
+<item key="DC611B95-6FA2-F6AC-BE07-01970604C63B" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>50B69408-38FE-65B1-699E-B73A6B9673D2</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="ControleTrafegoMarte" id="5BCD6E75-A879-22D5-11CE-04B38627CA4E" version="3.5">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 13:12:43 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>5BCD6E75-A879-22D5-11CE-04B38627CA4E</designId>
+</OSDM_Design>

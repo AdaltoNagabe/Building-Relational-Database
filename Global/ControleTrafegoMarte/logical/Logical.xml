@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="214A1C9E-A3D2-3D75-8763-63C3ED30FF54" mainViewID="A2566779-2231-4137-F118-F5F8F2C5C501">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 13:12:43 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>

@@ -1,0 +1,181 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="1ADCF7F6-6309-F6F1-8E4F-79B4E487F6AA" name="restricao_espaco">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:09:47 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<engineerTo>
+<item key="DC611B95-6FA2-F6AC-BE07-01970604C63B" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_restricao" id="6290203E-AD43-0BCE-857F-92BBC3B563F6">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:09:59 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<engineerTo>
+<item key="DC611B95-6FA2-F6AC-BE07-01970604C63B" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tipo_restricao" id="2A90800A-440F-AAE4-03CB-820EC94ABE45">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:10:19 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<engineerTo>
+<item key="DC611B95-6FA2-F6AC-BE07-01970604C63B" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="coordenadas" id="4AA2FB8E-849B-F5E4-0C36-BBA4FFA86C50">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:10:41 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<engineerTo>
+<item key="DC611B95-6FA2-F6AC-BE07-01970604C63B" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="teto_bloqueio" id="AF4BA5CE-59A6-55A2-2756-82BD98C4737B">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:11:00 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<engineerTo>
+<item key="DC611B95-6FA2-F6AC-BE07-01970604C63B" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>20</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,20,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="piso_bloqueio" id="9F38B852-E9D4-E9D7-71BA-048347EEE639">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:11:32 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<engineerTo>
+<item key="DC611B95-6FA2-F6AC-BE07-01970604C63B" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>20</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,20,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="dt_inicio" id="72F171A1-62AC-8AF8-924F-D44E92E460F2">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:12:18 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<engineerTo>
+<item key="DC611B95-6FA2-F6AC-BE07-01970604C63B" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="hora_inicio" id="D41507AB-ED83-DB46-D750-4BE756421FA8">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:12:28 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<engineerTo>
+<item key="DC611B95-6FA2-F6AC-BE07-01970604C63B" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT014</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Attribute_8" id="49C46F53-1C2C-B274-3A15-929F33767499">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:12:40 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<engineerTo>
+<item key="DC611B95-6FA2-F6AC-BE07-01970604C63B" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="dt_fim" id="23317149-0AAE-2C55-A4C1-B73D1E182608">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:12:48 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<engineerTo>
+<item key="DC611B95-6FA2-F6AC-BE07-01970604C63B" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="hora_fim" id="E57E8595-BD47-DB3C-138B-ED7804F24730">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:12:59 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<engineerTo>
+<item key="DC611B95-6FA2-F6AC-BE07-01970604C63B" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT014</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="status" id="01766CE2-8E1B-7B16-6C4E-00F1D463AF88">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:13:34 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<engineerTo>
+<item key="DC611B95-6FA2-F6AC-BE07-01970604C63B" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="3F6C8107-9CC1-0D06-EBFD-F1042DFE111B" name="restricao_espaco PK">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:10:16 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<engineerTo>
+<item key="DC611B95-6FA2-F6AC-BE07-01970604C63B" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>6290203E-AD43-0BCE-857F-92BBC3B563F6</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

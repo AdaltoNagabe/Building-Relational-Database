@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_7" directorySegmentName="seg_0" id="C03C715C-6AF6-1491-C964-2C22940DA777">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:37:10 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<engineerTo>
+<item key="DC611B95-6FA2-F6AC-BE07-01970604C63B" value="true"/>
+</engineerTo>
+<sourcePk>6E616E67-5AF3-E214-AF94-69E09061AF90</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>*</sourceCardinality>
+<sourceEntity>0D6D76B0-A2C9-D96B-5767-560344FA831E</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>1ADCF7F6-6309-F6F1-8E4F-79B4E487F6AA</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

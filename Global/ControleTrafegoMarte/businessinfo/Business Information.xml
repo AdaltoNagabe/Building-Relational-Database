@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<BusinessInfoDesign class="oracle.dbtools.crest.model.businessinfo.BusinessInfoDesign" name="Business Information" id="52B16E47-9DB0-C3F9-74C6-4DBD5D04F6D7">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 13:12:43 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</BusinessInfoDesign>
