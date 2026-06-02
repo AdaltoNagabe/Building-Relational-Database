@@ -1,0 +1,78 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="D4F6E952-5057-31CF-C7EC-61B8869A1C15" name="zona_restricao">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:55:07 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<ordsAlias>relation_7</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="zn_rodoaeroportuaria_id_zona" id="EC24375B-3802-F8A9-881A-127D720AD50B">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:55:07 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="4A831A12-4335-79B7-1465-6B7344961F0D" referredColumn="BCDABCF2-F97A-70BF-C538-2D7C18482052"/>
+</associations>
+</Column>
+<Column name="restricao_espaco_id_restricao" id="C75F3351-5F30-B8B6-704B-8835913CA271">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:55:07 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="22F34D9F-ABCA-9C17-E061-619461BF0BBA" referredColumn="31093C30-2CB9-356C-48DD-86F87662F711"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="0E085A45-087B-5C30-AE88-F003D643D24E" name="Relation_7_PK">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:55:07 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EC24375B-3802-F8A9-881A-127D720AD50B"/>
+<colUsage columnID="C75F3351-5F30-B8B6-704B-8835913CA271"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="EBF00843-3914-34F3-52FF-3DFA33F5DAF4" name="restricao_espaco_zona_FK">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:55:07 UTC</createdTime>
+<generatorID>C03C715C-6AF6-1491-C964-2C22940DA777</generatorID>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EC24375B-3802-F8A9-881A-127D720AD50B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A6433DF0-066A-4BD4-DAC4-E6E58E059681" name="zona_restricao_espaco_FK">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:55:07 UTC</createdTime>
+<generatorID>C03C715C-6AF6-1491-C964-2C22940DA777</generatorID>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C75F3351-5F30-B8B6-704B-8835913CA271"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

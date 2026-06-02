@@ -1,0 +1,78 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="2AB33FB4-76C2-2061-669F-B9477B5F79F0" name="piloto_veiculo">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:55:07 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<ordsAlias>relation_3</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="piloto_id_piloto" id="FC636BD9-20A6-4CB4-8E51-9973870D6296">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:55:07 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A2D8CDBA-7F78-2AE0-BD1D-F396C916D182" referredColumn="02EA084D-2649-70D7-A0D0-397E429649B8"/>
+</associations>
+</Column>
+<Column name="veiculo_id_veiculo" id="334F4ED0-5B3E-1520-4A42-887BD7F5C146">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:55:07 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="676A4560-31D1-1E80-9793-44EECAB28480" referredColumn="D3EF2B8F-09A7-523D-0B0D-276B579554BF"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="A4E57277-4FFF-89ED-4427-F29A7D61402B" name="Relation_3_PK">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:55:07 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FC636BD9-20A6-4CB4-8E51-9973870D6296"/>
+<colUsage columnID="334F4ED0-5B3E-1520-4A42-887BD7F5C146"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="62B63873-77FE-0B57-5E46-7EC6F6613738" name="veiculo_piloto_FK">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:55:07 UTC</createdTime>
+<generatorID>82F4F9EE-4F16-0078-8D71-AB3794E73640</generatorID>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FC636BD9-20A6-4CB4-8E51-9973870D6296"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="98E20CDC-87E4-E978-0A5C-8139D2BEE48C" name="piloto_veiculo_FK">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:55:07 UTC</createdTime>
+<generatorID>82F4F9EE-4F16-0078-8D71-AB3794E73640</generatorID>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="334F4ED0-5B3E-1520-4A42-887BD7F5C146"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

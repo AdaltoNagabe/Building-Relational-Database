@@ -1,0 +1,194 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="6F791581-E0BB-5895-B5CE-B44C846DF853" name="veiculo">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:55:07 UTC</createdTime>
+<generatorID>829AB469-9B84-1065-687A-6A55A2CA6C55</generatorID>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_veiculo" id="D3EF2B8F-09A7-523D-0B0D-276B579554BF">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:55:07 UTC</createdTime>
+<generatorID>82686C52-352A-1F66-B46B-288C0E6194C7</generatorID>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nome" id="61A3C916-682B-0416-1A4B-F09624686873">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:55:07 UTC</createdTime>
+<generatorID>38F2ECCD-CF69-8E39-0329-5F78B080EFD6</generatorID>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="prefixo" id="DAADCE06-11AA-1CA0-2E07-7DBA713F39F6">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:55:07 UTC</createdTime>
+<generatorID>0B40A671-E85C-1650-ED6F-E55CC39AB8AC</generatorID>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="prorietario" id="676A3AB3-1BEA-270B-D9A6-F272C4F9BEF4">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:55:07 UTC</createdTime>
+<generatorID>B82496F7-7065-3D28-56BB-BCECC13A62B0</generatorID>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="veic_espec_id_especificacao" id="A0211BE3-5095-002C-FBDB-9EDE85ABDF6F">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:55:07 UTC</createdTime>
+<generatorID>2ED0B91D-BB0F-A4A7-DF45-5EF88695D997</generatorID>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="542CD25B-A751-2798-C62A-D2A677DFFF9B" referredColumn="24A2CC87-904C-D71A-9220-BFADE1898978"/>
+</associations>
+</Column>
+<Column name="tipo_veiculo_id_tipo" id="4ECBEAD5-5B1A-80FA-382B-F96BA9851BF0">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:55:07 UTC</createdTime>
+<generatorID>6C083694-2682-1500-0D79-5EBA16F92561</generatorID>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="C327CAE2-1758-F675-9E61-D0E35F4CD7B8" referredColumn="ECB0CF42-7688-0283-9CDA-84FAF5BF4A99"/>
+</associations>
+</Column>
+<Column name="zn_rodoaeroportuaria_id_zona" id="FF49EA5E-B0B2-10C7-8B2E-BC5E59A433B9">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:55:07 UTC</createdTime>
+<generatorID>F8FB5151-06D0-681F-E9D9-C431D5998C2E</generatorID>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="4FD2CF60-A5CD-89DB-F7F8-8FE40CDE1B68" referredColumn="BCDABCF2-F97A-70BF-C538-2D7C18482052"/>
+</associations>
+</Column>
+<Column name="rota_rota_ID" id="F59479A3-46FE-0C46-7A41-DACF3042FFF4">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:55:07 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="248AFB78-96DB-E4CA-BA41-6C3CE85C839E" referredColumn="05660C6F-6DB2-B896-FA2C-DF1B976C7911"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="0E3647C3-5826-E6FC-6E39-F065FA5B8F20" name="veiculo_PK">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:55:07 UTC</createdTime>
+<generatorID>410A951A-36E1-AA3B-5B21-D79B08CE565E</generatorID>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D3EF2B8F-09A7-523D-0B0D-276B579554BF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="BABB319D-C38A-92DF-0359-858F470A1283" name="veiculo__IDX">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:55:07 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>0E7604C3-B3BC-4D43-35B0-5ECF7B59E837</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="A0211BE3-5095-002C-FBDB-9EDE85ABDF6F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="35E23F47-EDC7-B55C-D22D-867C92600C9B" name="veiculo_veiculo_espec_FK">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:55:07 UTC</createdTime>
+<generatorID>0E7604C3-B3BC-4D43-35B0-5ECF7B59E837</generatorID>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A0211BE3-5095-002C-FBDB-9EDE85ABDF6F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="AC4426B3-95EB-9729-87D6-1D0E220CA7DF" name="veiculo_zn_rodoaero_FK">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:55:07 UTC</createdTime>
+<generatorID>67E284D9-7921-B373-CB70-708A6E221064</generatorID>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FF49EA5E-B0B2-10C7-8B2E-BC5E59A433B9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="74292B1A-6F39-D3D8-B294-645474CEF7D3" name="veiculo_tipo_veiculo_FK">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:55:07 UTC</createdTime>
+<generatorID>A4D6148F-0B89-0202-9D3D-4001407CB323</generatorID>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4ECBEAD5-5B1A-80FA-382B-F96BA9851BF0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="27F6B2D3-4803-027B-7559-CA624B44730E" name="veiculo_rota_FK">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:55:07 UTC</createdTime>
+<generatorID>F89D2E98-BCD0-A17B-2E1C-17523831CC46</generatorID>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F59479A3-46FE-0C46-7A41-DACF3042FFF4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

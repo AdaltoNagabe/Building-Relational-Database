@@ -1,0 +1,78 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="ECCD8F47-6B3D-455E-1C92-6CDEE1D85137" name="veiculo_telemetria">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:55:07 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<ordsAlias>relation_4</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="veiculo_id_veiculo" id="62B20DD3-5733-89D9-04C9-9F4B16397938">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:55:07 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="3A80E4E1-F8F7-6FD4-093A-E0D7F731FDB9" referredColumn="D3EF2B8F-09A7-523D-0B0D-276B579554BF"/>
+</associations>
+</Column>
+<Column name="telemetria_id_telemetria" id="A97FF7A2-C57B-7273-F1B9-2A8DC53CAE83">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:55:07 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="58D0C716-4B25-7FE9-6BF8-D6F11207FC34" referredColumn="F6CEF763-322D-A944-4F97-932BB0DB22EB"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="207FA256-6263-BD60-9B26-BAF36419E96B" name="Relation_4_PK">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:55:07 UTC</createdTime>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="62B20DD3-5733-89D9-04C9-9F4B16397938"/>
+<colUsage columnID="A97FF7A2-C57B-7273-F1B9-2A8DC53CAE83"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="09683EA9-7913-ABE1-C48E-58D0052A4040" name="telemetria_veiculo_FK">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:55:07 UTC</createdTime>
+<generatorID>3DAF1BE3-EE35-2D18-04B6-49C9D6D22D8F</generatorID>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="62B20DD3-5733-89D9-04C9-9F4B16397938"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A875FC41-B7B1-1E0B-D8C6-BD9B2AB4C5FF" name="veiculo_telemetria_FK">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:55:07 UTC</createdTime>
+<generatorID>3DAF1BE3-EE35-2D18-04B6-49C9D6D22D8F</generatorID>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A97FF7A2-C57B-7273-F1B9-2A8DC53CAE83"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

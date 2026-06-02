@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="7CEACF41-21F5-3816-92AF-BC0004996ECB" containerWithKeyObject="42D65B7C-EB41-2910-E3BC-100D8286FD12" localFKIndex="B30BA231-6423-9DBA-3FCE-3FCB81348772" name="rota_restricao_espaco_FK">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:55:07 UTC</createdTime>
+<generatorID>AD2E280C-32BC-503C-DA3E-C457D6ED297A</generatorID>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<referredTableLongName>restricao_espaco</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>281E49EE-027C-1DA6-B027-9122B92BA9BD</referredTableID>
+<keyObject>6FE91D45-3D27-1F24-D518-019F85D09C2D</keyObject>
+<referredKeyID>6FE91D45-3D27-1F24-D518-019F85D09C2D</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_restricao</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

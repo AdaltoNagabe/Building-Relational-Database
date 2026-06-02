@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="57AEED8A-698E-622D-A48E-0C713000B9B3" containerWithKeyObject="7C6E83B5-DCA4-BDE1-6CEF-788A5E9F7FB3" localFKIndex="2146ED8D-6474-801E-974C-86273BDC4FF2" name="veiculo_espec_veiculo_FK">
+<createdBy>adalto.nagabe</createdBy>
+<createdTime>2026-06-02 14:55:07 UTC</createdTime>
+<generatorID>0E7604C3-B3BC-4D43-35B0-5ECF7B59E837</generatorID>
+<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
+<referredTableLongName>veiculo</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>6F791581-E0BB-5895-B5CE-B44C846DF853</referredTableID>
+<keyObject>0E3647C3-5826-E6FC-6E39-F065FA5B8F20</keyObject>
+<referredKeyID>0E3647C3-5826-E6FC-6E39-F065FA5B8F20</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_veiculo</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

@@ -112,17 +112,6 @@
 <logicalDatatype>LOGDT014</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="Attribute_8" id="49C46F53-1C2C-B274-3A15-929F33767499">
-<createdBy>adalto.nagabe</createdBy>
-<createdTime>2026-06-02 14:12:40 UTC</createdTime>
-<ownerDesignName>ControleTrafegoMarte</ownerDesignName>
-<engineerTo>
-<item key="DC611B95-6FA2-F6AC-BE07-01970604C63B" value="true"/>
-</engineerTo>
-<nullsAllowed>true</nullsAllowed>
-<use>0</use>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-</Attribute>
 <Attribute name="dt_fim" id="23317149-0AAE-2C55-A4C1-B73D1E182608">
 <createdBy>adalto.nagabe</createdBy>
 <createdTime>2026-06-02 14:12:48 UTC</createdTime>
