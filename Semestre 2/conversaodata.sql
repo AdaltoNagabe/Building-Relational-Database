@@ -1,0 +1,1 @@
+insert into t_rhstu_paciente values(1,'Adalto Massashiro Nagabe',08361902899,'182079818',to_date('15011969','DDMMYYYY'),'M','Superior Completo','Casado','O',1.70,75.0);
